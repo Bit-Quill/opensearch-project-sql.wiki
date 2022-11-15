@@ -1,1 +1,0 @@
-Describes how LIMIT clause and paging behave in the v2 engine.
