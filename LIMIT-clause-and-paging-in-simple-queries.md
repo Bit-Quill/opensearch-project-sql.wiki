@@ -23,7 +23,7 @@ The following use cases
 
 # v1 behavior
 
-# Desired Behavior
+# Desired behaviour
 
 ## Without cursor request, without LIMIT clause 
 
@@ -33,10 +33,11 @@ SELECT <...> FROM <...> WHERE <...>
 ```
 
 ## Without cursor request, with LIMIT clause
+
 Sample query
 ```sql
 SELECT <...> FROM <...> WHERE <...> LIMIT <...>
 ```
 ## With cursor request
 
-# v1 engine considerations
+# References
